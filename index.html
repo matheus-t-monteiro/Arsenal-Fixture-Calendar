@@ -1508,14 +1508,14 @@ const menFixtures = [
   { date: "2026-12-20", opp: "Manchester United", home: true, time: "16:30" },
   { date: "2026-12-27", opp: "Crystal Palace", home: false, time: "19:00" },
   { date: "2026-12-30", opp: "Fulham", home: false, time: "19:30" },
-  { date: "2027-01-02", opp: "Ipswich Town", home: true, time: null },
-  { date: "2027-01-06", opp: "Brentford", home: true, time: "20:00" },
-  { date: "2027-01-08", dateEnd: "2027-01-11", opp: "Third Round · Opponent TBC", comp: "FA Cup", time: null, rangeLabel: "8–11 Jan 2027" },
-  { date: "2027-01-16", opp: "Hull City", home: false, time: null },
+  { date: "2027-01-02", opp: "Ipswich Town", home: true, time: "15:00" },
+  { date: "2027-01-05", opp: "Brentford", home: true, time: "19:30" },
+  { date: "2027-01-08", dateEnd: "2027-01-11", opp: "Bradford City", home: false, comp: "FA Cup", time: null, venue: "Valley Parade", rangeLabel: "8–11 Jan 2027" },
+  { date: "2027-01-16", opp: "Hull City", home: false, time: "15:00" },
   { date: "2027-01-20", opp: "Real Betis", home: false, time: "20:00", comp: "Champions League" },
-  { date: "2027-01-23", opp: "Newcastle United", home: true, time: null },
+  { date: "2027-01-23", opp: "Newcastle United", home: true, time: "17:30" },
   { date: "2027-01-27", opp: "Sabah", home: true, time: "20:00", comp: "Champions League" },
-  { date: "2027-01-30", opp: "Manchester City", home: false, time: null },
+  { date: "2027-01-31", opp: "Manchester City", home: false, time: "16:30" },
   { date: "2027-02-06", opp: "Liverpool", home: true, time: null },
   { date: "2027-02-10", opp: "Ipswich Town", home: false, time: "20:00" },
   { date: "2027-02-20", opp: "Fulham", home: true, time: null },
@@ -1634,10 +1634,10 @@ const womenFixtures = [
   { date: "2026-12-12", opp: "Everton Women", home: false, time: null, comp: "Barclays WSL", venue: "Goodison Park" },
   { date: "2026-12-16", opp: "Inter Milan", home: false, time: "20:00", comp: "UEFA Women's Champions League", venue: "San Siro" },
   { date: "2026-12-20", opp: "Charlton Women", home: false, time: null, comp: "Barclays WSL", venue: "The Valley" },
-  { date: "2027-01-10", opp: "Brighton Women", home: true, time: null, comp: "Barclays WSL", venue: "Emirates Stadium" },
-  { date: "2027-01-21", opp: "Liverpool FCW", home: true, time: null, comp: "Barclays WSL", venue: "Emirates Stadium" },
+  { date: "2027-01-10", opp: "Brighton Women", home: true, time: "12:30", comp: "Barclays WSL", venue: "Emirates Stadium" },
+  { date: "2027-01-21", opp: "Liverpool FCW", home: true, time: "19:00", comp: "Barclays WSL", venue: "Emirates Stadium" },
   { date: "2027-01-24", opp: "London City Lionesses", home: false, time: null, comp: "Barclays WSL", venue: "Copperjax Community Stadium" },
-  { date: "2027-01-30", opp: "Manchester City WFC", home: true, time: null, comp: "Barclays WSL", venue: "Emirates Stadium" },
+  { date: "2027-01-30", opp: "Manchester City WFC", home: true, time: "17:30", comp: "Barclays WSL", venue: "Emirates Stadium" },
   { date: "2027-02-05", opp: "Birmingham City WFC", home: false, time: null, comp: "Barclays WSL", venue: "St. Andrew's @ Knighthead Park" },
   { date: "2027-02-12", opp: "Crystal Palace Women", home: false, time: null, comp: "Barclays WSL", venue: "VBS Community Stadium" },
   { date: "2027-03-12", opp: "Tottenham Women", home: true, time: null, comp: "Barclays WSL", venue: "Emirates Stadium" },
@@ -2484,7 +2484,7 @@ infoSlide.innerHTML = `
     <p><strong>Champions League:</strong> the league-phase schedule was confirmed 29 Aug 2026 &mdash; Napoli (a), Lille (h), Bayern Munich (a), Slavia Prague (a), Borussia Dortmund (h), Real Madrid (h), Real Betis (a) and Sabah (h). Knockout rounds (play-off through the final) aren't shown here yet &mdash; they depend on Arsenal's progress past the league phase and aren't confirmed.</p>
     <p>Saturday/Sunday Premier League kickoff times are confirmed closer to each matchweek by broadcasters &mdash; shown as &ldquo;Time TBC&rdquo; until then.</p>
     <p><strong>EFL Cup:</strong> Arsenal enter at the third round as one of the Premier League's UEFA-competition teams, drawn away to Ipswich Town on 15 Sep 2026, then away to Fleetwood Town in the fourth round on 27 Oct 2026. Later rounds aren't included since they depend on progression and aren't scheduled yet.</p>
-    <p><strong>FA Cup:</strong> as a Premier League side, Arsenal enter at the third round. The opponent isn't drawn yet, so it's shown as a window (8&ndash;11 Jan 2027). Later rounds aren't included since they depend on progression and aren't scheduled yet.</p>
+    <p><strong>FA Cup:</strong> as a Premier League side, Arsenal enter at the third round. The third-round draw (7 Dec 2026) paired Arsenal away at Bradford City; the exact date and kickoff aren't confirmed yet, so it's shown as a window (8&ndash;11 Jan 2027). Later rounds aren't included since they depend on progression and aren't scheduled yet.</p>
     <p>Made by <a href="https://matheusmonteiro.design/" target="_blank" rel="noopener noreferrer">Matheus Monteiro</a></p>
   </div>
 `;
