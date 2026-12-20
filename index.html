@@ -1505,7 +1505,11 @@ const menFixtures = [
     } },
   { date: "2026-12-09", opp: "Real Madrid", home: true, time: "20:00", comp: "Champions League", score: { arsenal: 2, opponent: 4 }, scorers: { arsenal: [ {name:"Martin Ødegaard",min:13}, {name:"Viktor Gyökeres",min:38} ], opponent: [ {name:"Kylian Mbappé",min:2}, {name:"Yan Diomande",min:4}, {name:"Kylian Mbappé",min:19}, {name:"Jude Bellingham",min:45} ] } },
   { date: "2026-12-13", opp: "AFC Bournemouth", home: true, time: "14:00", score: { arsenal: 4, opponent: 1 }, scorers: { arsenal: [ {name:"Kai Havertz",min:9}, {name:"Martin Ødegaard",min:52}, {name:"Bruno Guimarães",min:56}, {name:"Martin Ødegaard",min:75} ], opponent: [ {name:"James Hill",min:32} ] } },
-  { date: "2026-12-20", opp: "Manchester United", home: true, time: "16:30" },
+  { date: "2026-12-20", opp: "Manchester United", home: true, time: "16:30", score: { arsenal: 3, opponent: 2 },
+    scorers: {
+      arsenal: [ { name: "Christos Tzolis", min: 7 }, { name: "Piero Hincapié", min: 32 }, { name: "Kai Havertz", min: 49 } ],
+      opponent: [ { name: "Bruno Fernandes", min: 45 }, { name: "Bruno Fernandes", min: 53 } ]
+    } },
   { date: "2026-12-27", opp: "Crystal Palace", home: false, time: "19:00" },
   { date: "2026-12-30", opp: "Fulham", home: false, time: "19:30" },
   { date: "2027-01-02", opp: "Ipswich Town", home: true, time: "15:00" },
@@ -1636,7 +1640,11 @@ const womenFixtures = [
       arsenal: [ { name: "Taylor Hinds", min: 11 }, { name: "Alessia Russo", min: 59 }, { name: "Alessia Russo", min: 66 }, { name: "Caitlin Foord", min: 68 } ],
       opponent: [ { name: "Hikaru Kitagawa", min: 65 } ]
     } },
-  { date: "2026-12-16", opp: "Inter Milan", home: false, time: "20:00", comp: "UEFA Women's Champions League", venue: "San Siro" },
+  { date: "2026-12-16", opp: "Inter Milan", home: false, time: "20:00", comp: "UEFA Women's Champions League", venue: "Stadio Brianteo", score: { arsenal: 6, opponent: 1 },
+    scorers: {
+      arsenal: [ { name: "Frida Maanum", min: 2 }, { name: "Georgia Stanway", min: 13 }, { name: "Alessia Russo", min: 20 }, { name: "Alessia Russo", min: 51 }, { name: "Alessia Russo", min: 69 }, { name: "Stina Blackstenius", min: 90 } ],
+      opponent: [ { name: "Haley Bugeja", min: 64 } ]
+    } },
   { date: "2026-12-20", opp: "Charlton Women", home: false, time: null, comp: "Barclays WSL", venue: "The Valley" },
   { date: "2027-01-10", opp: "Brighton Women", home: true, time: "12:30", comp: "Barclays WSL", venue: "Emirates Stadium" },
   { date: "2027-01-21", opp: "Liverpool FCW", home: true, time: "19:00", comp: "Barclays WSL", venue: "Emirates Stadium" },
@@ -1767,32 +1775,32 @@ const womenCrestByOpponent = {
 // re-checked against that same live squad list on 2 Sept 2026 and all match
 // exactly — no renumbering to record.
 const menPlayers = [
-  { num: 1, first: "David", last: "Raya", pos: "GK", injured: false, stats: { shield: { app: 1, min: 90, g: 0, a: 0 }, pl: { app: 15, min: 1329, g: 0, a: 0, yc: 1, rc: 0 }, cl: { app: 5, min: 450, g: 0, a: 0 } } },
+  { num: 1, first: "David", last: "Raya", pos: "GK", injured: false, stats: { shield: { app: 1, min: 90, g: 0, a: 0 }, pl: { app: 16, min: 1419, g: 0, a: 0, yc: 1, rc: 0 }, cl: { app: 5, min: 450, g: 0, a: 0 } } },
   { num: 13, first: "Kepa", last: "Arrizabalaga", pos: "GK", injured: false, stats: { cl: { app: 1, min: 90, g: 0, a: 0 }, pl: { app: 1, min: 21, g: 0, a: 0 }, efl: { app: 1, min: 90, g: 0, a: 0 } } },
   { num: 30, first: "Illan", last: "Meslier", pos: "GK", injured: false, stats: { efl: { app: 1, min: 90, g: 0, a: 0 } } },
 
   { num: 2, first: "William", last: "Saliba", pos: "DF", injured: false, stats: { cl: { app: 1, min: 44, g: 0, a: 0 }, pl: { app: 2, min: 180, g: 0, a: 0, yc: 1 } } },
   { num: 3, first: "Cristhian", last: "Mosquera", pos: "DF", injured: false, stats: { cl: { app: 1, min: 25, g: 0, a: 0 }, efl: { app: 1, min: 90, g: 0, a: 0 }, shield: { app: 1, min: 90, g: 0, a: 0 }, pl: { app: 2, min: 169, g: 0, a: 0 } } },
-  { num: 4, first: "Ben", last: "White", pos: "DF", injured: false, stats: { efl: { app: 1, min: 44, g: 0, a: 0 }, shield: { app: 1, min: 90, g: 0, a: 0 }, pl: { app: 9, min: 685, g: 0, a: 3, yc: 0 }, cl: { app: 4, min: 239, g: 0, a: 0 } } },
-  { num: 5, first: "Piero", last: "Hincapié", pos: "DF", injured: false, stats: { efl: { app: 1, min: 90, g: 0, a: 0 }, shield: { app: 1, min: 30, g: 0, a: 0 }, pl: { app: 9, min: 258, g: 0, a: 0, yc: 0 }, cl: { app: 4, min: 336, g: 0, a: 0 } } },
-  { num: 6, first: "Gabriel", last: "Magalhães", pos: "DF", injured: false, stats: { shield: { app: 1, min: 90, g: 0, a: 0 }, pl: { app: 15, min: 1350, g: 2, a: 0, yc: 2, rc: 0 }, cl: { app: 6, min: 540, g: 0, a: 0 }, efl: { app: 1, min: 45, g: 0, a: 0 } } },
-  { num: 12, first: "Jurriën", last: "Timber", pos: "DF", injured: false, stats: { efl: { app: 1, min: 46, g: 0, a: 0 }, pl: { app: 10, min: 636, g: 1, a: 0, yc: 2, rc: 0 }, cl: { app: 5, min: 293, g: 1, a: 0 } } },
-  { num: 15, first: "Ezri", last: "Konsa", pos: "DF", injured: false, stats: { pl: { app: 12, min: 1001, g: 1, a: 0, yc: 1 }, cl: { app: 6, min: 471, g: 0, a: 0, yc: 2, rc: 0 }, efl: { app: 2, min: 53, g: 0, a: 0 } } },
+  { num: 4, first: "Ben", last: "White", pos: "DF", injured: false, stats: { efl: { app: 1, min: 44, g: 0, a: 0 }, shield: { app: 1, min: 90, g: 0, a: 0 }, pl: { app: 10, min: 760, g: 0, a: 5 }, cl: { app: 4, min: 239, g: 0, a: 0 } } },
+  { num: 5, first: "Piero", last: "Hincapié", pos: "DF", injured: false, stats: { efl: { app: 1, min: 90, g: 0, a: 0 }, shield: { app: 1, min: 30, g: 0, a: 0 }, pl: { app: 10, min: 348, g: 1, a: 0 }, cl: { app: 4, min: 336, g: 0, a: 0 } } },
+  { num: 6, first: "Gabriel", last: "Magalhães", pos: "DF", injured: false, stats: { shield: { app: 1, min: 90, g: 0, a: 0 }, pl: { app: 16, min: 1440, g: 2, a: 1, yc: 3, rc: 0 }, cl: { app: 6, min: 540, g: 0, a: 0 }, efl: { app: 1, min: 45, g: 0, a: 0 } } },
+  { num: 12, first: "Jurriën", last: "Timber", pos: "DF", injured: false, stats: { efl: { app: 1, min: 46, g: 0, a: 0 }, pl: { app: 11, min: 651, g: 1, a: 0, yc: 2, rc: 0 }, cl: { app: 5, min: 293, g: 1, a: 0 } } },
+  { num: 15, first: "Ezri", last: "Konsa", pos: "DF", injured: false, stats: { pl: { app: 13, min: 1091, g: 1, a: 0, yc: 1 }, cl: { app: 6, min: 471, g: 0, a: 0, yc: 2, rc: 0 }, efl: { app: 2, min: 53, g: 0, a: 0 } } },
   { num: 33, first: "Riccardo", last: "Calafiori", pos: "DF", injured: false, stats: { shield: { app: 1, min: 60, g: 1, a: 0 }, pl: { app: 14, min: 1030, g: 1, a: 2, yc: 1 }, cl: { app: 2, min: 114, g: 0, a: 0 } } },
   { num: 49, first: "Myles", last: "Lewis-Skelly", pos: "DF", injured: false, stats: { shield: { app: 1, min: 75, g: 0, a: 1 }, pl: { app: 12, min: 497, g: 0, a: 0, yc: 2, rc: 0 }, efl: { app: 2, min: 172, g: 0, a: 0 }, cl: { app: 4, min: 222, g: 0, a: 1, yc: 1 } } },
 
-  { num: 8, first: "Martin", last: "Ødegaard", pos: "MF", injured: false, stats: { shield: { app: 1, min: 84, g: 1, a: 0, yc: 1, rc: 0 }, pl: { app: 15, min: 1221, g: 5, a: 1, yc: 1, rc: 0 }, cl: { app: 6, min: 366, g: 2, a: 1, yc: 2 }, efl: { app: 2, min: 59, g: 0, a: 0 } } },
-  { num: 10, first: "Eberechi", last: "Eze", pos: "MF", injured: false, stats: { shield: { app: 1, min: 6, g: 0, a: 0 }, pl: { app: 12, min: 522, g: 2, a: 1, yc: 0 }, cl: { app: 5, min: 321, g: 2, a: 0 }, efl: { app: 2, min: 100, g: 0, a: 1 } } },
-  { num: 23, first: "Mikel", last: "Merino", pos: "MF", injured: false, stats: { pl: { app: 13, min: 362, g: 0, a: 1, yc: 2 }, cl: { app: 6, min: 253, g: 0, a: 1, yc: 1 }, efl: { app: 1, min: 90, g: 1, a: 1 } } },
-  { num: 36, first: "Martín", last: "Zubimendi", pos: "MF", injured: false, stats: { shield: { app: 1, min: 15, g: 0, a: 0 }, pl: { app: 7, min: 106, g: 0, a: 0 }, cl: { app: 2, min: 98, g: 0, a: 0 }, efl: { app: 2, min: 167, g: 0, a: 1 } } },
-  { num: 39, first: "Bruno", last: "Guimarães", pos: "MF", injured: false, stats: { shield: { app: 1, min: 45, g: 0, a: 0 }, pl: { app: 13, min: 785, g: 3, a: 0, yc: 2 }, cl: { app: 5, min: 252, g: 0, a: 0, yc: 1 }, efl: { app: 2, min: 72, g: 0, a: 0 } } },
-  { num: 41, first: "Declan", last: "Rice", pos: "MF", injured: false, stats: { shield: { app: 1, min: 45, g: 0, a: 0 }, pl: { app: 14, min: 1126, g: 0, a: 6, yc: 2 }, cl: { app: 6, min: 540, g: 1, a: 1, yc: 1, rc: 0 } } },
+  { num: 8, first: "Martin", last: "Ødegaard", pos: "MF", injured: false, stats: { shield: { app: 1, min: 84, g: 1, a: 0, yc: 1, rc: 0 }, pl: { app: 16, min: 1304, g: 5, a: 1, yc: 1, rc: 0 }, cl: { app: 6, min: 366, g: 2, a: 1, yc: 2 }, efl: { app: 2, min: 59, g: 0, a: 0 } } },
+  { num: 10, first: "Eberechi", last: "Eze", pos: "MF", injured: false, stats: { shield: { app: 1, min: 6, g: 0, a: 0 }, pl: { app: 13, min: 537, g: 2, a: 1 }, cl: { app: 5, min: 321, g: 2, a: 0 }, efl: { app: 2, min: 100, g: 0, a: 1 } } },
+  { num: 23, first: "Mikel", last: "Merino", pos: "MF", injured: false, stats: { pl: { app: 14, min: 369, g: 0, a: 1, yc: 2 }, cl: { app: 6, min: 253, g: 0, a: 1, yc: 1 }, efl: { app: 1, min: 90, g: 1, a: 1 } } },
+  { num: 36, first: "Martín", last: "Zubimendi", pos: "MF", injured: false, stats: { shield: { app: 1, min: 15, g: 0, a: 0 }, pl: { app: 8, min: 113, g: 0, a: 0 }, cl: { app: 2, min: 98, g: 0, a: 0 }, efl: { app: 2, min: 167, g: 0, a: 1 } } },
+  { num: 39, first: "Bruno", last: "Guimarães", pos: "MF", injured: false, stats: { shield: { app: 1, min: 45, g: 0, a: 0 }, pl: { app: 14, min: 868, g: 3, a: 0, yc: 2 }, cl: { app: 5, min: 252, g: 0, a: 0, yc: 1 }, efl: { app: 2, min: 72, g: 0, a: 0 } } },
+  { num: 41, first: "Declan", last: "Rice", pos: "MF", injured: false, stats: { shield: { app: 1, min: 45, g: 0, a: 0 }, pl: { app: 15, min: 1216, g: 0, a: 6, yc: 2 }, cl: { app: 6, min: 540, g: 1, a: 1, yc: 1, rc: 0 } } },
 
   { num: 7, first: "Bukayo", last: "Saka", pos: "FW", injured: true, stats: { shield: { app: 1, min: 30, g: 0, a: 0 }, pl: { app: 7, min: 599, g: 3, a: 0 }, cl: { app: 3, min: 108, g: 1, a: 1 } } },
   { num: 14, first: "Viktor", last: "Gyökeres", pos: "FW", injured: false, stats: { shield: { app: 1, min: 15, g: 0, a: 0 }, pl: { app: 12, min: 339, g: 0, a: 1, yc: 1 }, cl: { app: 6, min: 417, g: 3, a: 2 }, efl: { app: 2, min: 180, g: 1, a: 0 } } },
-  { num: 17, first: "Christos", last: "Tzolis", pos: "FW", injured: false, stats: { shield: { app: 1, min: 90, g: 0, a: 2 }, pl: { app: 11, min: 688, g: 0, a: 2, yc: 2, rc: 0 }, cl: { app: 4, min: 204, g: 0, a: 1 }, efl: { app: 1, min: 14, g: 0, a: 0 } } },
-  { num: 20, first: "Noni", last: "Madueke", pos: "FW", injured: false, stats: { shield: { app: 1, min: 60, g: 0, a: 0 }, pl: { app: 11, min: 818, g: 2, a: 0, yc: 3, rc: 0 }, cl: { app: 6, min: 427, g: 1, a: 2 }, efl: { app: 1, min: 76, g: 1, a: 0 } } },
-  { num: 29, first: "Kai", last: "Havertz", pos: "FW", injured: false, stats: { efl: { app: 1, min: 90, g: 0, a: 0 }, shield: { app: 1, min: 75, g: 1, a: 0 }, pl: { app: 15, min: 1061, g: 5, a: 1, yc: 1 }, cl: { app: 3, min: 110, g: 0, a: 1, yc: 2, rc: 0 } } },
+  { num: 17, first: "Christos", last: "Tzolis", pos: "FW", injured: false, stats: { shield: { app: 1, min: 90, g: 0, a: 2 }, pl: { app: 12, min: 778, g: 1, a: 2, yc: 3, rc: 0 }, cl: { app: 4, min: 204, g: 0, a: 1 }, efl: { app: 1, min: 14, g: 0, a: 0 } } },
+  { num: 20, first: "Noni", last: "Madueke", pos: "FW", injured: false, stats: { shield: { app: 1, min: 60, g: 0, a: 0 }, pl: { app: 12, min: 893, g: 2, a: 0, yc: 3, rc: 0 }, cl: { app: 6, min: 427, g: 1, a: 2 }, efl: { app: 1, min: 76, g: 1, a: 0 } } },
+  { num: 29, first: "Kai", last: "Havertz", pos: "FW", injured: false, stats: { efl: { app: 1, min: 90, g: 0, a: 0 }, shield: { app: 1, min: 75, g: 1, a: 0 }, pl: { app: 16, min: 1151, g: 6, a: 1, yc: 1 }, cl: { app: 3, min: 110, g: 0, a: 1, yc: 2, rc: 0 } } },
 
   // Academy: first-team involved but not full first-team-squad regulars.
   // Kept to players who've actually featured (on the pitch) in an official
@@ -1851,10 +1859,10 @@ const womenPlayers = [
   { num: 26, first: "Katie", last: "Reid", pos: "DF", injured: true },
   { num: 31, first: "Smilla", last: "Holmberg", pos: "DF", injured: false, stats: { wsl: { app: 8, min: 217, g: 1, a: 0 }, wcl: { app: 2, min: 48, g: 0, a: 0 } } },
 
-  { num: 4, first: "Georgia", last: "Stanway", pos: "MF", injured: false, stats: { wsl: { app: 11, min: 896, g: 1, a: 1, yc: 1, rc: 0 }, wcl: { app: 4, min: 325, g: 1, a: 1, yc: 1, rc: 0 } } },
+  { num: 4, first: "Georgia", last: "Stanway", pos: "MF", injured: false, stats: { wsl: { app: 11, min: 896, g: 1, a: 1, yc: 1, rc: 0 }, wcl: { app: 4, min: 325, g: 2, a: 1, yc: 1, rc: 0 } } },
   { num: 8, first: "Mariona", last: "Caldentey", pos: "MF", injured: true, stats: { wsl: { app: 5, min: 310, g: 0, a: 0 }, wcl: { app: 2, min: 90, g: 1, a: 0 } } },
   { num: 10, first: "Kim", last: "Little", pos: "MF", injured: false, stats: { wsl: { app: 9, min: 567, g: 0, a: 3 }, wcl: { app: 4, min: 194, g: 0, a: 0 } } },
-  { num: 12, first: "Frida", last: "Maanum", pos: "MF", injured: false, stats: { wsl: { app: 5, min: 221, g: 1, a: 0 }, wcl: { app: 3, min: 201, g: 1, a: 0 } } },
+  { num: 12, first: "Frida", last: "Maanum", pos: "MF", injured: false, stats: { wsl: { app: 5, min: 221, g: 1, a: 0 }, wcl: { app: 3, min: 201, g: 2, a: 0 } } },
   { num: 14, first: "Geraldine", last: "Reuteler", pos: "MF", injured: false, stats: { wcl: { app: 2, min: 92, g: 0, a: 0 }, wsl: { app: 3, min: 65, g: 0, a: 0 } } },
   { num: 32, first: "Kyra", last: "Cooney-Cross", pos: "MF", injured: false, stats: { wsl: { app: 9, min: 579, g: 0, a: 0, yc: 1, rc: 0 }, wcl: { app: 5, min: 237, g: 0, a: 0 } } },
 
@@ -1863,8 +1871,8 @@ const womenPlayers = [
   { num: 17, first: "Michelle", last: "Agyemang", pos: "FW", injured: true },
   { num: 18, first: "Chloe", last: "Kelly", pos: "FW", injured: false, stats: { wsl: { app: 4, min: 124, g: 0, a: 0 }, wcl: { app: 1, g: 0, a: 0 } } },
   { num: 19, first: "Lisa", last: "Baum", pos: "FW", injured: false, stats: { wsl: { app: 11, min: 738, g: 2, a: 1 }, wcl: { app: 4, min: 221, g: 0, a: 0, yc: 1, rc: 0 } } },
-  { num: 23, first: "Alessia", last: "Russo", pos: "FW", injured: false, stats: { wsl: { app: 11, min: 983, g: 7, a: 2 }, wcl: { app: 4, min: 359, g: 4, a: 0 } } },
-  { num: 25, first: "Stina", last: "Blackstenius", pos: "FW", injured: false, stats: { wsl: { app: 8, min: 257, g: 0, a: 1 }, wcl: { app: 3, min: 5, g: 0, a: 0 } } },
+  { num: 23, first: "Alessia", last: "Russo", pos: "FW", injured: false, stats: { wsl: { app: 11, min: 983, g: 7, a: 2 }, wcl: { app: 4, min: 359, g: 7, a: 0 } } },
+  { num: 25, first: "Stina", last: "Blackstenius", pos: "FW", injured: false, stats: { wsl: { app: 8, min: 257, g: 0, a: 1 }, wcl: { app: 3, min: 5, g: 1, a: 0 } } },
   { num: 29, first: "Selina", last: "Cerci", pos: "FW", injured: true, stats: { wsl: { app: 3, min: 37, g: 0, a: 0 }, wcl: { app: 1, g: 0, a: 0 } } }
 ];
 
